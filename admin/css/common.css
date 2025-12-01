@@ -1,0 +1,61 @@
+    /* include Google Fonts in your HTML head:
+    <link href="https://fonts.googleapis.com/css2?family=Merienda&family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+    */
+
+    :root {
+        --teal: #2ec1ac;
+        --teal_hover: #279e8c;
+    }
+
+    /* Better to apply base font on body instead of * for performance */
+    body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .h-font {
+        font-family: "Merienda", cursive;
+    }
+
+    /* remove up/down arrows in WebKit browsers */
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    /* remove spinner in Firefox 
+    input[type=number] {
+        -moz-appearance: textfield;
+    }*/
+    input[type="number"] {
+        appearance: textfield;
+        -webkit-appearance: textfield; /* fallback for some webkit builds */
+    }
+    /* custom background utility */
+    .custom-bg {
+        background-color: var(--teal);
+        border: 1px solid var(--teal);
+    }
+    .custom-bg:hover {
+        background-color: var(--teal_hover);
+        border-color: var(--teal_hover);
+    }
+
+    /* horizontal line used as divider */
+    .h-line {
+        width: 150px;
+        margin: 0 auto;
+        height: 1.7px;  
+    }
+
+    /* link styling and hover */
+    .link-text {
+        font-size: 23px;
+        font-weight: bold;
+    }
+
+    .my-hover:hover {
+        color: blue !important; /* remove !important unless needed */
+    }
